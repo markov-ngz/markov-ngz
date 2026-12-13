@@ -9,6 +9,7 @@ Feel free to check my projects below ⬇️ !
 
 ---------
 ## 📆 2026
+- [Aircraft Flight Simulator - cli tool generating fake flight data ](https://github.com/markov-ngz/aircraft-flight-simulator)
 - [Apache Fluss and Apache Doris to bridge Streaming and Analytics](https://github.com/markov-ngz/realtime-analytics-doris-fluss) ⭐
 - [Airflow CICD with ArgoCD - Complete workflow automation with a demo video](https://github.com/markov-ngz/devsecops-airflow-argocd) ⭐
 - [CloudConfidence - data pipeline to evaluate weather forecast errors](https://github.com/markov-ngz/cloudconfidence)
